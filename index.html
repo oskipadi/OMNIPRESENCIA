@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
+  <title>Omnipresencia</title>
+  <link href="omnipresencia.css" rel="stylesheet" type="text/css">
+  <!-- Link Swiper's CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+</head>
+<body>
+  <header id="masthead" class="site-header">
+    <div class="site-brandign">
+      <div class="site-title">
+        <a href="https://menosplasticoesfantastico.com/">
+          <img src="original.png" alt="Menos Plástico es Fantástico">
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="titulo_proyecto">OMNIPRESENCIA</h1>
+    <h2 class="subtitulo_proyecto">QUE ESTÁ PRESENTE A LA VEZ EN TODAS PARTES, ATRIBUTO SOLO DE DIOS</h2>
+
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><img src="4.jpg" alt="Imagen 4"></div>
+        <div class="swiper-slide"><img src="8.jpg" alt="Imagen 8"></div>
+        <div class="swiper-slide"><img src="10.jpg" alt="Imagen 10"></div>
+        <div class="swiper-slide"><img src="11.jpg" alt="Imagen 11"></div>
+      </div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-pagination"></div>
+    </div>
+
+    <div class="tecnica">
+      <p>Punta Norte de Punta Herradura, zona de anidación de tortugas marinas.</p>
+    </div>
+
+    <h2 class="slogan">
+      Nuestros océanos y playas están llenas de basura, ¿Por qué?
+    </h2>
+
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><img src="12.jpg" alt="Imagen 12"></div>
+        <div class="swiper-slide"><img src="2.jpg" alt="Imagen 2"></div>
+        <div class="swiper-slide"><img src="9.jpg" alt="Imagen 9"></div>
+      </div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-pagination"></div>
+    </div>
+
+    <div class="sinopsis">
+      <p>Los plásticos ligeros tardan 150 años en degradarse, esto ya de por sí es grave, ahora que la degradación es relativa, ¿acaso las cosas no existen solo porque no las podemos ver?, la degradación paulatina del plástico lo lleva a romperse en dos, cien, mil pequeñas y casi invisibles partes, es decir, no las vemos, pero existen.</p>
+      <p>Podemos afirmar entonces que desde su explotación masiva y comercial a mediados del siglo pasado todo el plástico que se ha fabricado está aún con nosotros, en algún lado, en algún lugar, en algún ser, en todos lados, en todos los lugares, es omnipresente.</p>
+    </div>
+
+    <section class="contacto">
+      <h4 class="proyectos">Directora</h4>
+      <h1>Ana del Pilar Antillanca Oliva</h1>
+      <a href="tel:+5219831218358">+52 1 983 121 8358</a><br>
+      <a href="https://www.menosplasticoesfantastico.com/" target="_blank" rel="noopener noreferrer">www.menosplasticoesfantastico.com</a>
+    </section>
+
+    <div class="site-brandign">
+      <div class="site-title">
+        <a href="https://menosplasticoesfantastico.com/">
+          <img src="original.png" alt="Menos Plástico es Fantástico">
+        </a>
+      </div>
+    </div>
+
+    <section class="contacto">
+      <div class="cajas">
+        <div class="mail">
+          <p>Fotógrafa</p>
+          <span>Diseño Web</span>
+        </div>
+        <div class="redes">
+          <p>Chris Williams</p>
+          <span>Óscar Padilla</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Efecto revelar eslogan -->
+  <script>
+    const elements = document.querySelectorAll('.slogan');
+
+    function checkReveal() {
+      elements.forEach((el) => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight * 0.8) {
+          el.classList.add('visible');
+        }
+      });
+    }
+
+    window.addEventListener('scroll', checkReveal);
+    checkReveal();
+  </script>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script>
+    const swipers = document.querySelectorAll('.mySwiper');
+    swipers.forEach((container) => {
+      new Swiper(container, {
+        spaceBetween: 20,
+        centeredSlides: true,
+        autoplay: {
+          delay: 3500,
+          disableOnInteraction: false,
+        },
+        pagination: {
+          el: container.querySelector('.swiper-pagination'),
+          clickable: true,
+        },
+        navigation: {
+          nextEl: container.querySelector('.swiper-button-next'),
+          prevEl: container.querySelector('.swiper-button-prev'),
+        },
+      });
+    });
+  </script>
+</body>
+</html>

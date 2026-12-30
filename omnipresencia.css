@@ -1,0 +1,164 @@
+@charset "UTF-8";
+
+html {
+  scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  color: #272727;
+  font-family: "Switzer", sans-serif;
+  background: #f3f3ee;
+}
+
+a {
+  text-decoration: none;
+  color: #272727;
+}
+
+#masthead {
+  padding: 65px 0 1px;
+}
+
+.site-title {
+  font-family: "Zodiak", serif;
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 100;
+  line-height: 90%;
+  letter-spacing: -1px;
+  max-width: 120px;
+  margin: -1px auto;
+  text-align: center;
+}
+
+.site-title img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.titulo_proyecto {
+  font-size: clamp(60px, 10vw, 150px);
+  font-weight: 300;
+  line-height: 90%;
+  letter-spacing: -2px;
+  margin: 50px;
+  padding-left: 80px;
+  opacity: 0;
+  animation: aparecer 5s ease forwards;
+}
+
+.subtitulo_proyecto {
+  font-size: clamp(15px, 2.5vw, 30px);
+  text-align: center;
+  font-weight: 100;
+  line-height: 90%;
+  letter-spacing: -1px;
+  margin: 50px;
+  padding-left: 80px;
+  opacity: 0;
+  animation: aparecer 5s ease forwards;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.swiper {
+  width: 50%;
+  height: 100%;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: #444;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.tecnica {
+  font-size: 1vw;
+  text-align: center;
+  margin: 16px 0 0;
+}
+
+.slogan {
+  font-size: clamp(40px, 5vw, 150px);
+  font-weight: 300;
+  line-height: 90%;
+  letter-spacing: -2px;
+  margin: 7vw;
+  padding-left: 80px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.9s ease, transform 3s ease;
+}
+
+.slogan.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.sinopsis {
+  margin: 0 auto;
+  padding-top: 5vw;
+  text-align: justify;
+  font-size: 2vw;
+  line-height: 1.5em;
+  letter-spacing: 0.5px;
+  word-spacing: -0.1em;
+  padding-bottom: 10vw;
+  max-width: 35em;
+  text-indent: 2em;
+}
+
+.sinopsis p + p {
+  margin-top: 1em;
+}
+
+.contacto {
+  text-align: center;
+  line-height: 300%;
+}
+
+.proyectos {
+  text-align: center;
+  font-size: clamp(1.2rem, 3vw, 2rem);
+}
+
+.cajas {
+  padding-right: 30px;
+  margin-top: 2%;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+.mail,
+.redes {
+  display: flex;
+  flex-direction: column;
+}
